@@ -70,7 +70,7 @@ Regular numpy would yield a scalar `int` or `float`.  This is a difference betwe
 #### Solution:
 
 This uses array broadcasting to convert two vectors a and b into a row and a column vector.  The `[:,None]` bit adds an extra dimension.
-Just like the [broadcasting rules in NumPy](), broadcasting in JAX works because at least one of the two arrays has a trailing dimension of 1.  
+Just like the [broadcasting rules in NumPy](https://numpy.org/doc/stable/user/basics.broadcasting.html), broadcasting in JAX works because at least one of the two arrays has a trailing dimension of 1.  
 
 ```python
 def outer(a, b):
